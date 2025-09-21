@@ -28,7 +28,7 @@
 #define LCD_PIN_ID      17
 #define LCD_PIN_SDA     18
 #define LCD_PIN_DC      8
-#define LCD_PIN_BLK     46
+#define LCD_PIN_BLK     38
 
 #ifndef MY_DISP_HOR_RES
 #warning Please define or replace the macro MY_DISP_HOR_RES with the actual screen width, default value 320 is used for now.
